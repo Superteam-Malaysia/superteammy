@@ -8,6 +8,7 @@ import { EventsSection } from "@/components/landing/EventsSection";
 import { MembersSpotlight } from "@/components/landing/MembersSpotlight";
 import { PartnersSection } from "@/components/landing/PartnersSection";
 import { FAQSection } from "@/components/landing/FAQSection";
+import { SubmitProjectSection } from "@/components/landing/SubmitProjectSection";
 import {
   getStats,
   getEvents,
@@ -61,6 +62,8 @@ export default async function Home() {
         <PartnersSection partners={partners} content={siteContent.partners} />
         <hr className="border-white/10 w-full mx-auto my-0" />
         <FAQSection faqs={faqs} content={siteContent.faq_section} />
+        <hr className="border-white/10 w-full mx-auto my-0" />
+        <SubmitProjectSection />
         <hr className="border-white/10 w-full mx-auto my-0 hidden md:block" />
 
       </div>

@@ -329,6 +329,8 @@ Create a `.env.local` file from the provided template:
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_DEFAULT_KEY` | Yes | Supabase anon/publishable key for client-side access |
 | `SUPABASE_SERVICE_ROLE_KEY` | Yes | Supabase service role key for server-side admin operations (invite redemption, user creation) |
 | `NEXT_PUBLIC_SITE_URL` | Yes | Public URL of the site (`http://localhost:3000` for development) |
+| `STMY_OS_URL` | For the submit form | STMY OS base URL (`https://app.stmy.fun`). The home page's "Submit your project" form forwards to its `/api/public/leads` |
+| `STMY_OS_LEADS_SECRET` | For the submit form | Shared secret; must equal `LEADS_INTAKE_SECRET` on STMY OS. Server-only, never `NEXT_PUBLIC_` |
 
 ```env
 # Supabase (required)
